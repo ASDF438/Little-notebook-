@@ -1,5 +1,6 @@
 # Little-notebook-
 A small ledger, nothing fancy, but its performance is decent...
+                                          ZH-README   EN—README
 
 Little Ledger
 A lightweight desktop ledger app for bookkeeping only, with no distractions
